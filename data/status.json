@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01 05:20:47 UTC",
+  "last_checked_utc": "2026-12-02 12:47:38 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -1069,7 +1069,7 @@
           "requested_url": "https://slotsaiboon.vip",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://slotsaiboon.vip/guide",
+          "final_url": "https://www.baniimprumuturgent.info/credit-fulger-aprobat-online-fara-verificare/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.vip/",
@@ -1077,6 +1077,10 @@
             },
             {
               "url": "https://slotsaiboon.vip/guide",
+              "status_code": 301
+            },
+            {
+              "url": "https://www.baniimprumuturgent.info/credit-fulger-aprobat-online-fara-verificare/",
               "status_code": 200
             }
           ],
@@ -1089,14 +1093,14 @@
           "requested_url": "https://slotsaiboon.casino",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.betegel106.com/",
+          "final_url": "https://m.pokerbeta219.com/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.casino/",
               "status_code": 301
             },
             {
-              "url": "https://m.betegel106.com/",
+              "url": "https://m.pokerbeta219.com/",
               "status_code": 200
             }
           ],
@@ -1136,7 +1140,7 @@
           "requested_url": "https://slotsaiboon.plus",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://slotsaiboon6.com/",
+          "final_url": "https://slotsaiboona.net/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.plus/",
@@ -1152,6 +1156,14 @@
             },
             {
               "url": "https://slotsaiboon6.com/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slotsaiboona.co/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slotsaiboona.net/",
               "status_code": 200
             }
           ],
@@ -1164,7 +1176,7 @@
           "requested_url": "https://slotsaiboon.ltd",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://slotsaiboon6.com/",
+          "final_url": "https://slotsaiboona.net/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.ltd/",
@@ -1176,6 +1188,14 @@
             },
             {
               "url": "https://slotsaiboon6.com/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slotsaiboona.co/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slotsaiboona.net/",
               "status_code": 200
             }
           ],
@@ -1188,7 +1208,7 @@
           "requested_url": "https://slotsaiboon.cool",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://slotsaiboon6.com/",
+          "final_url": "https://slotsaiboona.net/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.cool/",
@@ -1196,6 +1216,14 @@
             },
             {
               "url": "https://slotsaiboon6.com/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slotsaiboona.co/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slotsaiboona.net/",
               "status_code": 200
             }
           ],
@@ -1685,7 +1713,7 @@
           "domain": "hubhengjing888.win",
           "requested_url": "https://hubhengjing888.win",
           "ok": true,
-          "status_code": 200,
+          "status_code": 403,
           "final_url": "https://m.casinoslot624.com/",
           "redirect_chain": [
             {
@@ -1698,7 +1726,7 @@
             },
             {
               "url": "https://m.casinoslot624.com/",
-              "status_code": 200
+              "status_code": 403
             }
           ],
           "error": null,
@@ -1985,14 +2013,14 @@
           "requested_url": "https://slot1111.com",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://slot1111.life/",
+          "final_url": "https://slot1111.media/",
           "redirect_chain": [
             {
               "url": "https://slot1111.com/",
               "status_code": 301
             },
             {
-              "url": "https://slot1111.life/",
+              "url": "https://slot1111.media/",
               "status_code": 200
             }
           ],
@@ -2064,7 +2092,7 @@
           "requested_url": "https://slot1111.plus",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://slot1111.art/",
+          "final_url": "https://slot1111.media/",
           "redirect_chain": [
             {
               "url": "https://slot1111.plus/",
@@ -2088,6 +2116,10 @@
             },
             {
               "url": "https://slot1111.art/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slot1111.media/",
               "status_code": 200
             }
           ],
@@ -2100,7 +2132,7 @@
           "requested_url": "https://slot1111.news",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://slot1111.art/",
+          "final_url": "https://slot1111.media/",
           "redirect_chain": [
             {
               "url": "https://slot1111.news/",
@@ -2120,6 +2152,10 @@
             },
             {
               "url": "https://slot1111.art/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slot1111.media/",
               "status_code": 200
             }
           ],
@@ -2132,7 +2168,7 @@
           "requested_url": "https://slot1111.love",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://slot1111.art/",
+          "final_url": "https://slot1111.media/",
           "redirect_chain": [
             {
               "url": "https://slot1111.love/",
@@ -2148,6 +2184,10 @@
             },
             {
               "url": "https://slot1111.art/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slot1111.media/",
               "status_code": 200
             }
           ],
@@ -2176,7 +2216,7 @@
           "requested_url": "https://slot1111.link",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://slot1111.art/",
+          "final_url": "https://slot1111.media/",
           "redirect_chain": [
             {
               "url": "https://slot1111.link/",
@@ -2188,6 +2228,10 @@
             },
             {
               "url": "https://slot1111.art/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slot1111.media/",
               "status_code": 200
             }
           ],
@@ -2229,14 +2273,14 @@
           "requested_url": "https://vip.hubslotxo3.com",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://member.winwin-888.com/",
+          "final_url": "https://m.xmax888.com/",
           "redirect_chain": [
             {
               "url": "https://vip.hubslotxo3.com/",
               "status_code": 301
             },
             {
-              "url": "https://member.winwin-888.com/",
+              "url": "https://m.xmax888.com/",
               "status_code": 200
             }
           ],
