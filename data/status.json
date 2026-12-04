@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04 13:44:05 UTC",
+  "last_checked_utc": "2026-12-04 22:16:03 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -1762,16 +1762,11 @@
         {
           "domain": "hubhengjing888.app",
           "requested_url": "https://hubhengjing888.app",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://hubhengjing888.app/",
-          "redirect_chain": [
-            {
-              "url": "https://hubhengjing888.app/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
@@ -2080,15 +2075,15 @@
           "requested_url": "https://slot1111.plus",
           "ok": true,
           "status_code": 200,
-          "final_url": "http://slot1111.plus/",
+          "final_url": "https://slot1111.plus/",
           "redirect_chain": [
             {
-              "url": "http://slot1111.plus/",
+              "url": "https://slot1111.plus/",
               "status_code": 200
             }
           ],
           "error": null,
-          "scheme_used": "http",
+          "scheme_used": "https",
           "is_final": false
         },
         {
