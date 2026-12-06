@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-05 22:06:18 UTC",
+  "last_checked_utc": "2026-12-06 11:14:21 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -187,11 +187,24 @@
         {
           "domain": "pgslot1.to",
           "requested_url": "https://pgslot1.to",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://m.bettingsouk.com/",
+          "redirect_chain": [
+            {
+              "url": "https://pgslot1.to/",
+              "status_code": 301
+            },
+            {
+              "url": "https://789win4.biz/",
+              "status_code": 301
+            },
+            {
+              "url": "https://m.bettingsouk.com/",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
@@ -1080,14 +1093,14 @@
           "requested_url": "https://slotsaiboon.casino",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.pokerbeta219.com/",
+          "final_url": "https://m.754grandbetting.com/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.casino/",
               "status_code": 301
             },
             {
-              "url": "https://m.pokerbeta219.com/",
+              "url": "https://m.754grandbetting.com/",
               "status_code": 200
             }
           ],
@@ -1687,11 +1700,24 @@
         {
           "domain": "hubhengjing888.win",
           "requested_url": "https://hubhengjing888.win",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://m.betasus315.com/",
+          "redirect_chain": [
+            {
+              "url": "https://hubhengjing888.win/",
+              "status_code": 301
+            },
+            {
+              "url": "https://78wind.com/",
+              "status_code": 301
+            },
+            {
+              "url": "https://m.betasus315.com/",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
