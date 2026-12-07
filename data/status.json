@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-06 22:11:27 UTC",
+  "last_checked_utc": "2026-12-07 12:27:08 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -911,11 +911,20 @@
         {
           "domain": "pacvip.co",
           "requested_url": "https://pacvip.co",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Connection error: HTTPConnectionPool(host='pacvip.co', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='pacvip.co', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+          "ok": true,
+          "status_code": 401,
+          "final_url": "http://ww547.pacvip.co/?tkn=19vnMT3S",
+          "redirect_chain": [
+            {
+              "url": "https://pacvip.co/",
+              "status_code": 302
+            },
+            {
+              "url": "http://ww547.pacvip.co/?tkn=19vnMT3S",
+              "status_code": 401
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
@@ -1084,14 +1093,14 @@
           "requested_url": "https://slotsaiboon.casino",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.754grandbetting.com/",
+          "final_url": "https://m.sekabet344.com/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.casino/",
               "status_code": 301
             },
             {
-              "url": "https://m.754grandbetting.com/",
+              "url": "https://m.sekabet344.com/",
               "status_code": 200
             }
           ],
@@ -1693,7 +1702,7 @@
           "requested_url": "https://hubhengjing888.win",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.betasus315.com/",
+          "final_url": "https://m.betasus351.com/",
           "redirect_chain": [
             {
               "url": "https://hubhengjing888.win/",
@@ -1704,7 +1713,7 @@
               "status_code": 301
             },
             {
-              "url": "https://m.betasus315.com/",
+              "url": "https://m.betasus351.com/",
               "status_code": 200
             }
           ],
