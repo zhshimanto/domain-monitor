@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-07 12:27:08 UTC",
+  "last_checked_utc": "2026-12-08 03:54:35 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -189,7 +189,7 @@
           "requested_url": "https://pgslot1.to",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.bettingsouk.com/",
+          "final_url": "https://play.bitmapvalley.com/",
           "redirect_chain": [
             {
               "url": "https://pgslot1.to/",
@@ -200,7 +200,7 @@
               "status_code": 301
             },
             {
-              "url": "https://m.bettingsouk.com/",
+              "url": "https://play.bitmapvalley.com/",
               "status_code": 200
             }
           ],
@@ -1689,11 +1689,24 @@
         {
           "domain": "hubhengjing888.com",
           "requested_url": "https://hubhengjing888.com",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Connection error: HTTPSConnectionPool(host='hubhengjing888.guru', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='hubhengjing888.guru', port=443): Failed to resolve 'hubhengjing888.guru' ([Errno -2] Name or service not known)\"))",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://hubhengjing888a.com",
+          "redirect_chain": [
+            {
+              "url": "https://hubhengjing888.com/",
+              "status_code": 301
+            },
+            {
+              "url": "http://hubhengjing888a.com/",
+              "status_code": 308
+            },
+            {
+              "url": "https://hubhengjing888a.com",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
@@ -1762,16 +1775,11 @@
         {
           "domain": "hubhengjing888.app",
           "requested_url": "https://hubhengjing888.app",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://hubhengjing888.app/",
-          "redirect_chain": [
-            {
-              "url": "https://hubhengjing888.app/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
@@ -1834,34 +1842,18 @@
           "requested_url": "https://hubhengjing888.zone",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://hubhengjing888.services/",
+          "final_url": "https://hubhengjing888a.com",
           "redirect_chain": [
             {
               "url": "https://hubhengjing888.zone/",
               "status_code": 301
             },
             {
-              "url": "https://hubhengjing888.ltd/",
-              "status_code": 301
+              "url": "http://hubhengjing888a.com/",
+              "status_code": 308
             },
             {
-              "url": "https://hubhengjing888.love/",
-              "status_code": 301
-            },
-            {
-              "url": "https://play.hubhengjing8884.com/",
-              "status_code": 301
-            },
-            {
-              "url": "https://hubhengjing888.today/",
-              "status_code": 301
-            },
-            {
-              "url": "https://hubhengjing888.beer/",
-              "status_code": 301
-            },
-            {
-              "url": "https://hubhengjing888.services/",
+              "url": "https://hubhengjing888a.com",
               "status_code": 200
             }
           ],
@@ -1874,7 +1866,7 @@
           "requested_url": "https://hubhengjing888.ltd",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://hubhengjing888.services/",
+          "final_url": "https://hubhengjing888a.com/",
           "redirect_chain": [
             {
               "url": "https://hubhengjing888.ltd/",
@@ -1898,6 +1890,10 @@
             },
             {
               "url": "https://hubhengjing888.services/",
+              "status_code": 301
+            },
+            {
+              "url": "https://hubhengjing888a.com/",
               "status_code": 200
             }
           ],
@@ -1910,7 +1906,7 @@
           "requested_url": "https://hubhengjing888.love",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://hubhengjing888.services/",
+          "final_url": "https://hubhengjing888a.com/",
           "redirect_chain": [
             {
               "url": "https://hubhengjing888.love/",
@@ -1930,6 +1926,10 @@
             },
             {
               "url": "https://hubhengjing888.services/",
+              "status_code": 301
+            },
+            {
+              "url": "https://hubhengjing888a.com/",
               "status_code": 200
             }
           ],
@@ -1942,7 +1942,7 @@
           "requested_url": "https://play.hubhengjing8884.com",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://hubhengjing888.services/",
+          "final_url": "https://hubhengjing888a.com/",
           "redirect_chain": [
             {
               "url": "https://play.hubhengjing8884.com/",
@@ -1958,6 +1958,10 @@
             },
             {
               "url": "https://hubhengjing888.services/",
+              "status_code": 301
+            },
+            {
+              "url": "https://hubhengjing888a.com/",
               "status_code": 200
             }
           ],
@@ -1970,7 +1974,7 @@
           "requested_url": "https://hubhengjing888.today",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://hubhengjing888.services/",
+          "final_url": "https://hubhengjing888a.com/",
           "redirect_chain": [
             {
               "url": "https://hubhengjing888.today/",
@@ -1982,6 +1986,10 @@
             },
             {
               "url": "https://hubhengjing888.services/",
+              "status_code": 301
+            },
+            {
+              "url": "https://hubhengjing888a.com/",
               "status_code": 200
             }
           ],
