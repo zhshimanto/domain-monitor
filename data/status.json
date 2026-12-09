@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-09 01:05:07 UTC",
+  "last_checked_utc": "2026-12-09 15:47:27 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -1025,15 +1025,19 @@
           "requested_url": "https://slotsaiboon.com",
           "ok": true,
           "status_code": 403,
-          "final_url": "http://slotsaiboon.com/",
+          "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=slotsaiboon.com",
           "redirect_chain": [
             {
-              "url": "http://slotsaiboon.com/",
+              "url": "https://slotsaiboon.com/",
+              "status_code": 302
+            },
+            {
+              "url": "https://www.hugedomains.com/domain_profile.cfm?d=slotsaiboon.com",
               "status_code": 403
             }
           ],
           "error": null,
-          "scheme_used": "http",
+          "scheme_used": "https",
           "is_final": false
         },
         {
@@ -1081,14 +1085,14 @@
           "requested_url": "https://slotsaiboon.casino",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.sekabet344.com/",
+          "final_url": "https://m.yinebet453.com/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.casino/",
               "status_code": 301
             },
             {
-              "url": "https://m.sekabet344.com/",
+              "url": "https://m.yinebet453.com/",
               "status_code": 200
             }
           ],
