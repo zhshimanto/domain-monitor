@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08 03:54:35 UTC",
+  "last_checked_utc": "2026-12-09 01:05:07 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -244,27 +244,15 @@
           "requested_url": "https://playpgslot1.to",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://pgslotto.win/",
+          "final_url": "http://playpgslot1.to/",
           "redirect_chain": [
             {
-              "url": "https://playpgslot1.to/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotto.to/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pg-slot-to.to/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotto.win/",
+              "url": "http://playpgslot1.to/",
               "status_code": 200
             }
           ],
           "error": null,
-          "scheme_used": "https",
+          "scheme_used": "http",
           "is_final": false
         },
         {
@@ -1036,16 +1024,16 @@
           "domain": "slotsaiboon.com",
           "requested_url": "https://slotsaiboon.com",
           "ok": true,
-          "status_code": 200,
-          "final_url": "https://slotsaiboon.com/",
+          "status_code": 403,
+          "final_url": "http://slotsaiboon.com/",
           "redirect_chain": [
             {
-              "url": "https://slotsaiboon.com/",
-              "status_code": 200
+              "url": "http://slotsaiboon.com/",
+              "status_code": 403
             }
           ],
           "error": null,
-          "scheme_used": "https",
+          "scheme_used": "http",
           "is_final": false
         },
         {
@@ -1069,7 +1057,7 @@
           "requested_url": "https://slotsaiboon.vip",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://www.baniimprumuturgent.info/credit-fulger-aprobat-online-fara-verificare/",
+          "final_url": "https://www.dakenvastgoedbeheer.nl/nokvorst-reparatie-renovatie/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.vip/",
@@ -1080,7 +1068,7 @@
               "status_code": 301
             },
             {
-              "url": "https://www.baniimprumuturgent.info/credit-fulger-aprobat-online-fara-verificare/",
+              "url": "https://www.dakenvastgoedbeheer.nl/nokvorst-reparatie-renovatie/",
               "status_code": 200
             }
           ],
@@ -1715,7 +1703,7 @@
           "requested_url": "https://hubhengjing888.win",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.betasus351.com/",
+          "final_url": "https://m.78winca.site/",
           "redirect_chain": [
             {
               "url": "https://hubhengjing888.win/",
@@ -1726,7 +1714,7 @@
               "status_code": 301
             },
             {
-              "url": "https://m.betasus351.com/",
+              "url": "https://m.78winca.site/",
               "status_code": 200
             }
           ],
@@ -1775,11 +1763,16 @@
         {
           "domain": "hubhengjing888.app",
           "requested_url": "https://hubhengjing888.app",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://hubhengjing888.app/",
+          "redirect_chain": [
+            {
+              "url": "https://hubhengjing888.app/",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
@@ -2243,11 +2236,20 @@
         {
           "domain": "vip.hubslotxo3.com",
           "requested_url": "https://vip.hubslotxo3.com",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Connection error: HTTPConnectionPool(host='vip.hubslotxo3.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='vip.hubslotxo3.com', port=80): Failed to resolve 'vip.hubslotxo3.com' ([Errno -2] Name or service not known)\"))",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://m.takvimbet576.com/",
+          "redirect_chain": [
+            {
+              "url": "https://vip.hubslotxo3.com/",
+              "status_code": 301
+            },
+            {
+              "url": "https://m.takvimbet576.com/",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
