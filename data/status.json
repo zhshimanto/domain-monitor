@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-09 15:47:27 UTC",
+  "last_checked_utc": "2026-12-10 17:32:06 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -244,15 +244,15 @@
           "requested_url": "https://playpgslot1.to",
           "ok": true,
           "status_code": 200,
-          "final_url": "http://playpgslot1.to/",
+          "final_url": "https://playpgslot1.to/",
           "redirect_chain": [
             {
-              "url": "http://playpgslot1.to/",
+              "url": "https://playpgslot1.to/",
               "status_code": 200
             }
           ],
           "error": null,
-          "scheme_used": "http",
+          "scheme_used": "https",
           "is_final": false
         },
         {
