@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10 17:32:06 UTC",
+  "last_checked_utc": "2026-12-11 18:54:02 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -189,7 +189,7 @@
           "requested_url": "https://pgslot1.to",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://play.bitmapvalley.com/",
+          "final_url": "https://m.imajbet1106.com/",
           "redirect_chain": [
             {
               "url": "https://pgslot1.to/",
@@ -200,7 +200,7 @@
               "status_code": 301
             },
             {
-              "url": "https://play.bitmapvalley.com/",
+              "url": "https://m.imajbet1106.com/",
               "status_code": 200
             }
           ],
@@ -2242,14 +2242,14 @@
           "requested_url": "https://vip.hubslotxo3.com",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.takvimbet576.com/",
+          "final_url": "https://m.lavakub168.com/",
           "redirect_chain": [
             {
               "url": "https://vip.hubslotxo3.com/",
               "status_code": 301
             },
             {
-              "url": "https://m.takvimbet576.com/",
+              "url": "https://m.lavakub168.com/",
               "status_code": 200
             }
           ],
