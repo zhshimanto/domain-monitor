@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11 18:54:02 UTC",
+  "last_checked_utc": "2026-12-12 17:34:56 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -1085,14 +1085,14 @@
           "requested_url": "https://slotsaiboon.casino",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.yinebet453.com/",
+          "final_url": "https://m.betnano1469.direct/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.casino/",
               "status_code": 301
             },
             {
-              "url": "https://m.yinebet453.com/",
+              "url": "https://m.betnano1469.direct/",
               "status_code": 200
             }
           ],
@@ -1707,7 +1707,7 @@
           "requested_url": "https://hubhengjing888.win",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.78winca.site/",
+          "final_url": "https://m.78win6.art/",
           "redirect_chain": [
             {
               "url": "https://hubhengjing888.win/",
@@ -1718,7 +1718,7 @@
               "status_code": 301
             },
             {
-              "url": "https://m.78winca.site/",
+              "url": "https://m.78win6.art/",
               "status_code": 200
             }
           ],
