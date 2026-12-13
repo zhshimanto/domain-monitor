@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-12 17:34:56 UTC",
+  "last_checked_utc": "2026-12-13 16:54:06 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -1132,26 +1132,10 @@
           "requested_url": "https://slotsaiboon.plus",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://slotsaiboona.net/",
+          "final_url": "https://slotsaiboon.plus/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.plus/",
-              "status_code": 301
-            },
-            {
-              "url": "https://slotsaiboon.ltd/",
-              "status_code": 301
-            },
-            {
-              "url": "https://slotsaiboon.cool/",
-              "status_code": 301
-            },
-            {
-              "url": "https://slotsaiboon6.com/",
-              "status_code": 301
-            },
-            {
-              "url": "https://slotsaiboona.net/",
               "status_code": 200
             }
           ],
@@ -1767,16 +1751,11 @@
         {
           "domain": "hubhengjing888.app",
           "requested_url": "https://hubhengjing888.app",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://hubhengjing888.app/",
-          "redirect_chain": [
-            {
-              "url": "https://hubhengjing888.app/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
@@ -1839,18 +1818,10 @@
           "requested_url": "https://hubhengjing888.zone",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://hubhengjing888a.com",
+          "final_url": "https://hubhengjing888.zone/",
           "redirect_chain": [
             {
               "url": "https://hubhengjing888.zone/",
-              "status_code": 301
-            },
-            {
-              "url": "http://hubhengjing888a.com/",
-              "status_code": 308
-            },
-            {
-              "url": "https://hubhengjing888a.com",
               "status_code": 200
             }
           ],
