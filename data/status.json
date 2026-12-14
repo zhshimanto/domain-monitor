@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-13 16:54:06 UTC",
+  "last_checked_utc": "2026-12-14 18:16:39 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -189,7 +189,7 @@
           "requested_url": "https://pgslot1.to",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.imajbet1106.com/",
+          "final_url": "https://m.imajbet1452.com/",
           "redirect_chain": [
             {
               "url": "https://pgslot1.to/",
@@ -200,7 +200,7 @@
               "status_code": 301
             },
             {
-              "url": "https://m.imajbet1106.com/",
+              "url": "https://m.imajbet1452.com/",
               "status_code": 200
             }
           ],
@@ -1751,11 +1751,16 @@
         {
           "domain": "hubhengjing888.app",
           "requested_url": "https://hubhengjing888.app",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://hubhengjing888.app/",
+          "redirect_chain": [
+            {
+              "url": "https://hubhengjing888.app/",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
@@ -1940,28 +1945,11 @@
         {
           "domain": "hubhengjing888.today",
           "requested_url": "https://hubhengjing888.today",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://hubhengjing888a.com/",
-          "redirect_chain": [
-            {
-              "url": "https://hubhengjing888.today/",
-              "status_code": 301
-            },
-            {
-              "url": "https://hubhengjing888.beer/",
-              "status_code": 301
-            },
-            {
-              "url": "https://hubhengjing888.services/",
-              "status_code": 301
-            },
-            {
-              "url": "https://hubhengjing888a.com/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": true
         }
@@ -2213,14 +2201,14 @@
           "requested_url": "https://vip.hubslotxo3.com",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.lavakub168.com/",
+          "final_url": "https://m.oslobet124.com/",
           "redirect_chain": [
             {
               "url": "https://vip.hubslotxo3.com/",
               "status_code": 301
             },
             {
-              "url": "https://m.lavakub168.com/",
+              "url": "https://m.oslobet124.com/",
               "status_code": 200
             }
           ],
