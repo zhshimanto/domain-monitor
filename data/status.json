@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-14 18:16:39 UTC",
+  "last_checked_utc": "2026-12-15 22:26:50 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -1061,7 +1061,7 @@
           "requested_url": "https://slotsaiboon.vip",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://www.dakenvastgoedbeheer.nl/nokvorst-reparatie-renovatie/",
+          "final_url": "https://www.napamusicsupply.com/acoustic-guitar/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.vip/",
@@ -1073,6 +1073,10 @@
             },
             {
               "url": "https://www.dakenvastgoedbeheer.nl/nokvorst-reparatie-renovatie/",
+              "status_code": 301
+            },
+            {
+              "url": "https://www.napamusicsupply.com/acoustic-guitar/",
               "status_code": 200
             }
           ],
@@ -1751,16 +1755,11 @@
         {
           "domain": "hubhengjing888.app",
           "requested_url": "https://hubhengjing888.app",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://hubhengjing888.app/",
-          "redirect_chain": [
-            {
-              "url": "https://hubhengjing888.app/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
@@ -1945,11 +1944,28 @@
         {
           "domain": "hubhengjing888.today",
           "requested_url": "https://hubhengjing888.today",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://hubhengjing888a.com/",
+          "redirect_chain": [
+            {
+              "url": "https://hubhengjing888.today/",
+              "status_code": 301
+            },
+            {
+              "url": "https://hubhengjing888.beer/",
+              "status_code": 301
+            },
+            {
+              "url": "https://hubhengjing888.services/",
+              "status_code": 301
+            },
+            {
+              "url": "https://hubhengjing888a.com/",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": true
         }
