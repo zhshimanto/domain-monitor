@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16 22:27:23 UTC",
+  "last_checked_utc": "2026-12-17 09:05:44 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -985,12 +985,12 @@
           "domain": "pac168.org",
           "requested_url": "https://pac168.org",
           "ok": true,
-          "status_code": 200,
+          "status_code": 403,
           "final_url": "http://pac168.org/",
           "redirect_chain": [
             {
               "url": "http://pac168.org/",
-              "status_code": 200
+              "status_code": 403
             }
           ],
           "error": null,
@@ -1136,15 +1136,15 @@
           "requested_url": "https://slotsaiboon.plus",
           "ok": true,
           "status_code": 200,
-          "final_url": "http://slotsaiboon.plus/",
+          "final_url": "https://slotsaiboon.plus/",
           "redirect_chain": [
             {
-              "url": "http://slotsaiboon.plus/",
+              "url": "https://slotsaiboon.plus/",
               "status_code": 200
             }
           ],
           "error": null,
-          "scheme_used": "http",
+          "scheme_used": "https",
           "is_final": false
         },
         {
