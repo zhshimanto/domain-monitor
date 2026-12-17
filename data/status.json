@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17 09:05:44 UTC",
+  "last_checked_utc": "2026-12-17 19:28:50 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -425,12 +425,16 @@
           "domain": "slotpromax.club",
           "requested_url": "https://slotpromax.club",
           "ok": true,
-          "status_code": 200,
-          "final_url": "https://slotpromax.club/",
+          "status_code": 403,
+          "final_url": "https://slotpromax.me/",
           "redirect_chain": [
             {
               "url": "https://slotpromax.club/",
-              "status_code": 200
+              "status_code": 301
+            },
+            {
+              "url": "https://slotpromax.me/",
+              "status_code": 403
             }
           ],
           "error": null,
@@ -457,8 +461,8 @@
           "domain": "slotpromax.com",
           "requested_url": "https://slotpromax.com",
           "ok": true,
-          "status_code": 200,
-          "final_url": "https://slotpromax.club/",
+          "status_code": 403,
+          "final_url": "https://slotpromax.me/",
           "redirect_chain": [
             {
               "url": "https://slotpromax.com/",
@@ -478,7 +482,11 @@
             },
             {
               "url": "https://slotpromax.club/",
-              "status_code": 200
+              "status_code": 301
+            },
+            {
+              "url": "https://slotpromax.me/",
+              "status_code": 403
             }
           ],
           "error": null,
@@ -489,8 +497,8 @@
           "domain": "slotpromax.fun",
           "requested_url": "https://slotpromax.fun",
           "ok": true,
-          "status_code": 200,
-          "final_url": "https://slotpromax.club/",
+          "status_code": 403,
+          "final_url": "https://slotpromax.me/",
           "redirect_chain": [
             {
               "url": "https://slotpromax.fun/",
@@ -502,7 +510,11 @@
             },
             {
               "url": "https://slotpromax.club/",
-              "status_code": 200
+              "status_code": 301
+            },
+            {
+              "url": "https://slotpromax.me/",
+              "status_code": 403
             }
           ],
           "error": null,
@@ -513,8 +525,8 @@
           "domain": "slotpromax.pro",
           "requested_url": "https://slotpromax.pro",
           "ok": true,
-          "status_code": 200,
-          "final_url": "https://slotpromax.club/",
+          "status_code": 403,
+          "final_url": "https://slotpromax.me/",
           "redirect_chain": [
             {
               "url": "https://slotpromax.pro/",
@@ -522,7 +534,11 @@
             },
             {
               "url": "https://slotpromax.club/",
-              "status_code": 200
+              "status_code": 301
+            },
+            {
+              "url": "https://slotpromax.me/",
+              "status_code": 403
             }
           ],
           "error": null,
@@ -533,8 +549,8 @@
           "domain": "slotpromax.vip",
           "requested_url": "https://slotpromax.vip",
           "ok": true,
-          "status_code": 200,
-          "final_url": "https://slotpromax.club/",
+          "status_code": 403,
+          "final_url": "https://slotpromax.me/",
           "redirect_chain": [
             {
               "url": "https://slotpromax.vip/",
@@ -550,7 +566,11 @@
             },
             {
               "url": "https://slotpromax.club/",
-              "status_code": 200
+              "status_code": 301
+            },
+            {
+              "url": "https://slotpromax.me/",
+              "status_code": 403
             }
           ],
           "error": null,
@@ -1089,14 +1109,14 @@
           "requested_url": "https://slotsaiboon.casino",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.betnano1469.direct/",
+          "final_url": "https://blog.handstudio.net/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.casino/",
               "status_code": 301
             },
             {
-              "url": "https://m.betnano1469.direct/",
+              "url": "https://blog.handstudio.net/",
               "status_code": 200
             }
           ],
