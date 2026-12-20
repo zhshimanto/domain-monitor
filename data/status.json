@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-19 18:58:19 UTC",
+  "last_checked_utc": "2026-12-20 08:54:52 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -136,24 +136,11 @@
         {
           "domain": "pgslot4.sh",
           "requested_url": "https://pgslot4.sh",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslot7.sh/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslot4.sh/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pg-slot.sh/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslot7.sh/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": true
         }
@@ -167,20 +154,11 @@
         {
           "domain": "pgslott.to",
           "requested_url": "https://pgslott.to",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotto.win/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslott.to/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotto.win/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
@@ -189,7 +167,7 @@
           "requested_url": "https://pgslot1.to",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://m.imajbet1452.com/",
+          "final_url": "https://m.betpuan404.com/",
           "redirect_chain": [
             {
               "url": "https://pgslot1.to/",
@@ -200,7 +178,7 @@
               "status_code": 301
             },
             {
-              "url": "https://m.imajbet1452.com/",
+              "url": "https://m.betpuan404.com/",
               "status_code": 200
             }
           ],
@@ -222,20 +200,11 @@
         {
           "domain": "pg-slotto.to",
           "requested_url": "https://pg-slotto.to",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotto.win/",
-          "redirect_chain": [
-            {
-              "url": "https://pg-slotto.to/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotto.win/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
@@ -258,44 +227,22 @@
         {
           "domain": "pgslotto.to",
           "requested_url": "https://pgslotto.to",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotto.win/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslotto.to/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pg-slot-to.to/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotto.win/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pg-slot-to.to",
           "requested_url": "https://pg-slot-to.to",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotto.win/",
-          "redirect_chain": [
-            {
-              "url": "https://pg-slot-to.to/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotto.win/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": true
         }
@@ -309,60 +256,33 @@
         {
           "domain": "pgslot.ceo",
           "requested_url": "https://pgslot.ceo",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://slotpg.ceo/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslot.ceo/",
-              "status_code": 301
-            },
-            {
-              "url": "https://slotpg.ceo/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pgslots.ceo",
           "requested_url": "https://pgslots.ceo",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://slotpg.ceo/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslots.ceo/",
-              "status_code": 301
-            },
-            {
-              "url": "https://slotpg.ceo/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pg-slot.ceo",
           "requested_url": "https://pg-slot.ceo",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://slotpg.ceo/",
-          "redirect_chain": [
-            {
-              "url": "https://pg-slot.ceo/",
-              "status_code": 301
-            },
-            {
-              "url": "https://slotpg.ceo/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
@@ -401,16 +321,11 @@
         {
           "domain": "slotpg.ceo",
           "requested_url": "https://slotpg.ceo",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://slotpg.ceo/",
-          "redirect_chain": [
-            {
-              "url": "https://slotpg.ceo/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": true
         }
@@ -755,16 +670,11 @@
         {
           "domain": "hubbet.online",
           "requested_url": "https://hubbet.online",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://hubbet.online/",
-          "redirect_chain": [
-            {
-              "url": "https://hubbet.online/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Connection error: HTTPConnectionPool(host='hubbet.online', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='hubbet.online', port=80): Failed to resolve 'hubbet.online' ([Errno -5] No address associated with hostname)\"))",
           "scheme_used": "https",
           "is_final": true
         }
@@ -1004,32 +914,22 @@
         {
           "domain": "pac168.org",
           "requested_url": "https://pac168.org",
-          "ok": true,
-          "status_code": 403,
-          "final_url": "http://pac168.org/",
-          "redirect_chain": [
-            {
-              "url": "http://pac168.org/",
-              "status_code": 403
-            }
-          ],
-          "error": null,
-          "scheme_used": "http",
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
+          "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pac168.vip",
           "requested_url": "https://pac168.vip",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pac168.vip/",
-          "redirect_chain": [
-            {
-              "url": "https://pac168.vip/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": true
         }
@@ -1245,20 +1145,11 @@
         {
           "domain": "pgslot.in",
           "requested_url": "https://pgslot.in",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotin.tech/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslot.in/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotin.tech/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
@@ -1276,160 +1167,88 @@
         {
           "domain": "pgslots.in",
           "requested_url": "https://pgslots.in",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotin.tech/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslots.in/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotin.tech/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pgslotss.in",
           "requested_url": "https://pgslotss.in",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotin.tech/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslotss.in/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotin.tech/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pgslot1.in",
           "requested_url": "https://pgslot1.in",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotin.tech/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslot1.in/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotin.tech/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pgslot2.in",
           "requested_url": "https://pgslot2.in",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotin.tech/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslot2.in/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotin.tech/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pgslot3.in",
           "requested_url": "https://pgslot3.in",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotin.tech/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslot3.in/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotin.tech/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pgslot4.in",
           "requested_url": "https://pgslot4.in",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotin.tech/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslot4.in/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotin.tech/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pg-slot.in",
           "requested_url": "https://pg-slot.in",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotin.tech/",
-          "redirect_chain": [
-            {
-              "url": "https://pg-slot.in/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotin.tech/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
         {
           "domain": "pgslott.in",
           "requested_url": "https://pgslott.in",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://pgslotin.tech/",
-          "redirect_chain": [
-            {
-              "url": "https://pgslott.in/",
-              "status_code": 301
-            },
-            {
-              "url": "https://pgslotin.tech/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
@@ -1775,11 +1594,16 @@
         {
           "domain": "hubhengjing888.app",
           "requested_url": "https://hubhengjing888.app",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://hubhengjing888.app/",
+          "redirect_chain": [
+            {
+              "url": "https://hubhengjing888.app/",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
