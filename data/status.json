@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-21 22:19:14 UTC",
+  "last_checked_utc": "2026-12-22 09:43:46 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -187,11 +187,24 @@
         {
           "domain": "pgslot1.to",
           "requested_url": "https://pgslot1.to",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://m.252grandbetting.com/",
+          "redirect_chain": [
+            {
+              "url": "https://pgslot1.to/",
+              "status_code": 301
+            },
+            {
+              "url": "https://789win4.biz/",
+              "status_code": 301
+            },
+            {
+              "url": "https://m.252grandbetting.com/",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
@@ -1068,7 +1081,7 @@
           "requested_url": "https://slotsaiboon.vip",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://www.napamusicsupply.com/acoustic-guitar/",
+          "final_url": "https://mpogacor-real.com/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.vip/",
@@ -1083,7 +1096,7 @@
               "status_code": 301
             },
             {
-              "url": "https://www.napamusicsupply.com/acoustic-guitar/",
+              "url": "https://mpogacor-real.com/",
               "status_code": 200
             }
           ],
