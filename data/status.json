@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-24 20:24:27 UTC",
+  "last_checked_utc": "2026-12-25 09:43:41 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -923,11 +923,20 @@
         {
           "domain": "pacvip.co",
           "requested_url": "https://pacvip.co",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Connection error: HTTPConnectionPool(host='pacvip.co', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='pacvip.co', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+          "ok": true,
+          "status_code": 401,
+          "final_url": "http://ww547.pacvip.co/?tkn=19vnMT3S",
+          "redirect_chain": [
+            {
+              "url": "https://pacvip.co/",
+              "status_code": 302
+            },
+            {
+              "url": "http://ww547.pacvip.co/?tkn=19vnMT3S",
+              "status_code": 401
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
@@ -1074,28 +1083,11 @@
         {
           "domain": "slotsaiboon.vip",
           "requested_url": "https://slotsaiboon.vip",
-          "ok": true,
-          "status_code": 200,
-          "final_url": "https://mpogacor-real.com/",
-          "redirect_chain": [
-            {
-              "url": "https://slotsaiboon.vip/",
-              "status_code": 301
-            },
-            {
-              "url": "https://slotsaiboon.vip/guide",
-              "status_code": 301
-            },
-            {
-              "url": "https://www.dakenvastgoedbeheer.nl/nokvorst-reparatie-renovatie/",
-              "status_code": 301
-            },
-            {
-              "url": "https://mpogacor-real.com/",
-              "status_code": 200
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Timed out after 10s",
           "scheme_used": "https",
           "is_final": false
         },
