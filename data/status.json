@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-25 20:20:40 UTC",
+  "last_checked_utc": "2026-12-26 09:17:04 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -784,7 +784,7 @@
           "requested_url": "https://rsggames.co",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://rsggame.app/",
+          "final_url": "https://rsggames.vip/",
           "redirect_chain": [
             {
               "url": "https://rsggames.co/",
@@ -800,6 +800,10 @@
             },
             {
               "url": "https://rsggame.app/",
+              "status_code": 301
+            },
+            {
+              "url": "https://rsggames.vip/",
               "status_code": 200
             }
           ],
@@ -861,7 +865,7 @@
           "requested_url": "https://rsggames.org",
           "ok": true,
           "status_code": 200,
-          "final_url": "https://rsggame.app/",
+          "final_url": "https://rsggames.vip/",
           "redirect_chain": [
             {
               "url": "https://rsggames.org/",
@@ -873,6 +877,10 @@
             },
             {
               "url": "https://rsggame.app/",
+              "status_code": 301
+            },
+            {
+              "url": "https://rsggames.vip/",
               "status_code": 200
             }
           ],
@@ -1009,12 +1017,12 @@
           "domain": "pac168.org",
           "requested_url": "https://pac168.org",
           "ok": true,
-          "status_code": 403,
+          "status_code": 200,
           "final_url": "http://pac168.org/",
           "redirect_chain": [
             {
               "url": "http://pac168.org/",
-              "status_code": 403
+              "status_code": 200
             }
           ],
           "error": null,
@@ -1758,11 +1766,16 @@
         {
           "domain": "hubhengjing888.app",
           "requested_url": "https://hubhengjing888.app",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://hubhengjing888.app/",
+          "redirect_chain": [
+            {
+              "url": "https://hubhengjing888.app/",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
