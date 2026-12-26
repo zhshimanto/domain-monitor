@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-26 09:17:04 UTC",
+  "last_checked_utc": "2026-12-26 19:14:11 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -1017,12 +1017,12 @@
           "domain": "pac168.org",
           "requested_url": "https://pac168.org",
           "ok": true,
-          "status_code": 200,
+          "status_code": 403,
           "final_url": "http://pac168.org/",
           "redirect_chain": [
             {
               "url": "http://pac168.org/",
-              "status_code": 200
+              "status_code": 403
             }
           ],
           "error": null,
