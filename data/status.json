@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-27 19:20:09 UTC",
+  "last_checked_utc": "2026-12-28 10:41:00 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -391,15 +391,15 @@
           "requested_url": "https://pgslotceo.work",
           "ok": true,
           "status_code": 200,
-          "final_url": "http://pgslotceo.work/",
+          "final_url": "https://pgslotceo.work/",
           "redirect_chain": [
             {
-              "url": "http://pgslotceo.work/",
+              "url": "https://pgslotceo.work/",
               "status_code": 200
             }
           ],
           "error": null,
-          "scheme_used": "http",
+          "scheme_used": "https",
           "is_final": false
         },
         {
@@ -931,11 +931,20 @@
         {
           "domain": "pacvip.co",
           "requested_url": "https://pacvip.co",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Connection error: HTTPConnectionPool(host='pacvip.co', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='pacvip.co', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+          "ok": true,
+          "status_code": 401,
+          "final_url": "http://ww547.pacvip.co/?tkn=19vnMT3S",
+          "redirect_chain": [
+            {
+              "url": "https://pacvip.co/",
+              "status_code": 302
+            },
+            {
+              "url": "http://ww547.pacvip.co/?tkn=19vnMT3S",
+              "status_code": 401
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
@@ -1067,12 +1076,12 @@
           "domain": "slotsaiboon.fun",
           "requested_url": "https://slotsaiboon.fun",
           "ok": true,
-          "status_code": 520,
+          "status_code": 200,
           "final_url": "https://slotsaiboon.fun/",
           "redirect_chain": [
             {
               "url": "https://slotsaiboon.fun/",
-              "status_code": 520
+              "status_code": 200
             }
           ],
           "error": null,
@@ -1082,11 +1091,28 @@
         {
           "domain": "slotsaiboon.vip",
           "requested_url": "https://slotsaiboon.vip",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://mpogacor-real.com/",
+          "redirect_chain": [
+            {
+              "url": "https://slotsaiboon.vip/",
+              "status_code": 301
+            },
+            {
+              "url": "https://slotsaiboon.vip/guide",
+              "status_code": 301
+            },
+            {
+              "url": "https://www.dakenvastgoedbeheer.nl/nokvorst-reparatie-renovatie/",
+              "status_code": 301
+            },
+            {
+              "url": "https://mpogacor-real.com/",
+              "status_code": 200
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
@@ -1829,15 +1855,15 @@
           "requested_url": "https://hubhengjing888.zone",
           "ok": true,
           "status_code": 200,
-          "final_url": "http://hubhengjing888.zone/",
+          "final_url": "https://hubhengjing888.zone/",
           "redirect_chain": [
             {
-              "url": "http://hubhengjing888.zone/",
+              "url": "https://hubhengjing888.zone/",
               "status_code": 200
             }
           ],
           "error": null,
-          "scheme_used": "http",
+          "scheme_used": "https",
           "is_final": false
         },
         {
@@ -2067,15 +2093,15 @@
           "requested_url": "https://slot1111.plus",
           "ok": true,
           "status_code": 200,
-          "final_url": "http://slot1111.plus/",
+          "final_url": "https://slot1111.plus/",
           "redirect_chain": [
             {
-              "url": "http://slot1111.plus/",
+              "url": "https://slot1111.plus/",
               "status_code": 200
             }
           ],
           "error": null,
-          "scheme_used": "http",
+          "scheme_used": "https",
           "is_final": false
         },
         {
