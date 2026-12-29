@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28 10:41:00 UTC",
+  "last_checked_utc": "2026-12-29 00:00:21 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -936,7 +936,7 @@
           "final_url": "http://ww547.pacvip.co/?tkn=19vnMT3S",
           "redirect_chain": [
             {
-              "url": "https://pacvip.co/",
+              "url": "http://pacvip.co/",
               "status_code": 302
             },
             {
@@ -945,7 +945,7 @@
             }
           ],
           "error": null,
-          "scheme_used": "https",
+          "scheme_used": "http",
           "is_final": false
         },
         {
@@ -1120,7 +1120,7 @@
           "domain": "slotsaiboon.casino",
           "requested_url": "https://slotsaiboon.casino",
           "ok": true,
-          "status_code": 200,
+          "status_code": 523,
           "final_url": "https://blog.handstudio.net/",
           "redirect_chain": [
             {
@@ -1129,7 +1129,7 @@
             },
             {
               "url": "https://blog.handstudio.net/",
-              "status_code": 200
+              "status_code": 523
             }
           ],
           "error": null,
