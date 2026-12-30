@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-29 21:40:16 UTC",
+  "last_checked_utc": "2026-12-30 10:09:11 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -1119,11 +1119,20 @@
         {
           "domain": "slotsaiboon.casino",
           "requested_url": "https://slotsaiboon.casino",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 523,
+          "final_url": "https://blog.handstudio.net/",
+          "redirect_chain": [
+            {
+              "url": "https://slotsaiboon.casino/",
+              "status_code": 301
+            },
+            {
+              "url": "https://blog.handstudio.net/",
+              "status_code": 523
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
