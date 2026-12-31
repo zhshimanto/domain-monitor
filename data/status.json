@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-31 10:00:12 UTC",
+  "last_checked_utc": "2026-12-31 21:08:33 UTC",
   "brands": [
     {
       "name": "PGSLOTSH",
@@ -931,20 +931,11 @@
         {
           "domain": "pacvip.co",
           "requested_url": "https://pacvip.co",
-          "ok": true,
-          "status_code": 401,
-          "final_url": "http://ww547.pacvip.co/?tkn=19vnMT3S",
-          "redirect_chain": [
-            {
-              "url": "https://pacvip.co/",
-              "status_code": 302
-            },
-            {
-              "url": "http://ww547.pacvip.co/?tkn=19vnMT3S",
-              "status_code": 401
-            }
-          ],
-          "error": null,
+          "ok": false,
+          "status_code": null,
+          "final_url": null,
+          "redirect_chain": [],
+          "error": "Connection error: HTTPConnectionPool(host='pacvip.co', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='pacvip.co', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))",
           "scheme_used": "https",
           "is_final": false
         },
@@ -1119,11 +1110,20 @@
         {
           "domain": "slotsaiboon.casino",
           "requested_url": "https://slotsaiboon.casino",
-          "ok": false,
-          "status_code": null,
-          "final_url": null,
-          "redirect_chain": [],
-          "error": "Timed out after 10s",
+          "ok": true,
+          "status_code": 523,
+          "final_url": "https://blog.handstudio.net/",
+          "redirect_chain": [
+            {
+              "url": "https://slotsaiboon.casino/",
+              "status_code": 301
+            },
+            {
+              "url": "https://blog.handstudio.net/",
+              "status_code": 523
+            }
+          ],
+          "error": null,
           "scheme_used": "https",
           "is_final": false
         },
